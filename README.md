@@ -21,10 +21,12 @@ Open to **co-op opportunities** in cybersecurity.
 - Team Leader, top 10% of 2,000+ teams, **Aramco Consulting Case Championship 2026**
 - Media Leader, **IAU Cybersecurity Club**
 
-## Featured Project
+## Featured Projects
 **[BMS Modbus Honeypot](https://github.com/ZainabAlramadhan/bms-modbus-honeypot)**: a decoy building controller that records Modbus TCP attacks and maps them to MITRE ATT&CK for ICS. It includes an attack simulator and a threat dashboard, and detected every simulated attack stage, from reconnaissance to life-safety tampering.
 
 [![BMS Modbus Honeypot dashboard](https://raw.githubusercontent.com/ZainabAlramadhan/bms-modbus-honeypot/main/docs/dashboard.png)](https://github.com/ZainabAlramadhan/bms-modbus-honeypot)
+
+**[Cyber Squad: Digital Forensics CTF](https://github.com/ZainabAlramadhan/cyber-squad-forensics-ctf)**: eight original forensics challenges, co-designed in a team of four and built as realistic incident investigations. They cover disk images, packet captures, log and database analysis, file integrity, and steganography. Each one comes with its scenario, how the evidence was built, and a full step-by-step solution using tools such as Autopsy, ProDiscover, Wireshark, and Kali Linux.
 
 ## Projects
 | Repository | What's inside |
