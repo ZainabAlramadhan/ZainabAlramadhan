@@ -16,7 +16,7 @@ Cyber Security and Digital Forensics student at Imam Abdulrahman Bin Faisal Univ
 Open to **co-op opportunities** in cybersecurity.
 
 ## Highlights
-- Finalist, **Black Hat MEA 2026 CTF** (team)
+- Qualified with my team for the finals of **Black Hat MEA 2026 CTF** (May 2027)
 - Top 3%, **KAUST Academy × NCA Cybersecurity Program**: one of 100 to reach Stage 3, out of ~3,000
 - Team Leader, top 10% of 2,000+ teams, **Aramco Consulting Case Championship 2026**
 - Media Leader, **IAU Cybersecurity Club**
